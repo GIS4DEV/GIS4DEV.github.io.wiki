@@ -13,6 +13,6 @@ Many code examples and instructional materials use a 'geom_to_wkt()' function in
 'centroid(transform(geometry, 4326))' works better than
 'transform(centroid(geometry),4326)'
 
-### Keeping the dynamic field names (e.g. with a prefix) in the model
+### Using dynamic field names (e.g. with a prefix) of calculated fields in models
 In Field Calculator: If you can calculate the text string equivalent of a field name, e.g. with the 'concat()' function, then you can get the _value_ associated with that field name by using the 'attribute()' function.
 In Execute SQL: The new field name is embedded in an SQL query through aliasing, e.g. 'astext(centroid(geom)) AS PointText' creates a field with the name 'PointText'. Because the query input to the Execute SQL algorithm does not accept a pre-calculated value, I do not know any way at this time to make that field name dynamic. More advanced modellers can export their model as a python script in order to program this.
