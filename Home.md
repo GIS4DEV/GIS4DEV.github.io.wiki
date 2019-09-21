@@ -11,10 +11,10 @@ This is not helping, or even working correctly inside of a model. You may leave 
 Many code examples and instructional materials use a `geom_to_wkt()` function in Field Calculator or an `astext()` function in SQL to show you the geometry data in a human-readable form. These functions are almost always just for debugging and instructional purposes, so you normally take them out before using the geometry data in a formula. Spatial functions will want to use the original geometry format, not the human-readable text.
 
 ### Hints for spatial functions in QGIS Execute SQL
-`ST_Distance()` seems to be more reliable than `Distance()`, perhaps all the 'ST_' prefix functions are also more reliable?
+`ST_Distance()` seems to be more reliable than `Distance()`, perhaps all the 'ST_' prefix functions are also more reliable? They should generally be interchangeable, but `st_distance()` helps ensure that the function won't be confused with the field calculator `distance()` function.
 `ST_Transform()` seems most reliable when it is the first function run on a geometry, so e.g.
-`centroid(transform(geometry, 4326))` works better than
-`transform(centroid(geometry),4326)`
+`centroid(st_transform(geometry, 4326))` works better than
+`st_transform(centroid(geometry),4326)`
 
 ### Using dynamic field names (e.g. with a prefix) of calculated fields in models
 In Field Calculator: If you can calculate the text string equivalent of a field name, e.g. with the `concat()` function, then you can get the _value_ associated with that field name by using the `attribute()` function.
