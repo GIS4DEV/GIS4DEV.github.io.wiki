@@ -8,7 +8,7 @@ Go into editing mode using the edit button at the top-right. Then scroll the end
 This is not helping, or even working correctly inside of a model. You may leave it out. This problem and advice were more appropriate to an older version of QGIS.
 
 ### When to expose geometries as text, or not
-Many code examples and instructional materials use a `geom_to_wkt()` function in Field Calculator or an `astext()` function in SQL to show you the geometry data in a human-readable form. These functions are almost always just for debugging and instructional purposes, so you normally take them out before using the geometry data in a formula.
+Many code examples and instructional materials use a `geom_to_wkt()` function in Field Calculator or an `astext()` function in SQL to show you the geometry data in a human-readable form. These functions are almost always just for debugging and instructional purposes, so you normally take them out before using the geometry data in a formula. Spatial functions will want to use the original geometry format, not the human-readable text.
 
 ### Hints for spatial functions in QGIS Execute SQL
 `ST_Distance()` seems to be more reliable than `Distance()`, perhaps all the 'ST_' prefix functions are also more reliable?
