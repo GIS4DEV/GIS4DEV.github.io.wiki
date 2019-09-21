@@ -4,6 +4,13 @@ This is a wiki set up to ask questions and post answers regarding the technical 
 ### How can I add a question?
 Go into editing mode using the edit button at the top-right. Then scroll the end of the document and add a new line, starting with h3, or three hash-tags.  Type a short title to your question.  Then start a new line and add more information.
 
+### Execute SQL must be the first algorithm in the model
+I'm 99% certain I was running `Execute SQL` later in the model earlier this week. After some questions, I'm retesting and I can only get Execute SQL working consistently if it's the first tool: that means it should have inputs of central business district point and of census tracts.
+So, you could put the `centroids` and `mean coordinates` in one model on their own. The user would have to run that first.
+Then, the direction & distance model can first run `Execute SQL`, and then run the distance `field calculator` afterward.
+I don't love this solution... I'll do some more research & possibly submit a bug / feature request for this issue.
+
+
 ### When to expose geometries as text, or not
 Many code examples and instructional materials use a `geom_to_wkt()` function in Field Calculator or an `astext()` function in SQL to show you the geometry data in a human-readable form. These functions are almost always just for debugging and instructional purposes, so you normally take them out before using the geometry data in a formula.
 
