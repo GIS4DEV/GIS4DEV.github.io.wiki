@@ -4,6 +4,9 @@ This is a wiki set up to ask questions and post answers regarding the technical 
 ### How can I add a question?
 Go into editing mode using the edit button at the top-right. Then scroll the end of the document and add a new line, starting with h3, or three hash-tags.  Type a short title to your question.  Then start a new line and add more information.
 
+### Adding the GDAL Convert Format tool in a model
+This is not helping, or even working correctly inside of a model. You may leave it out. This problem and advice were more appropriate to an older version of QGIS.
+
 ### When to expose geometries as text, or not
 Many code examples and instructional materials use a `geom_to_wkt()` function in Field Calculator or an `astext()` function in SQL to show you the geometry data in a human-readable form. These functions are almost always just for debugging and instructional purposes, so you normally take them out before using the geometry data in a formula.
 
