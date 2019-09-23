@@ -4,6 +4,10 @@ This is a wiki set up to ask questions and post answers regarding the technical 
 ### How can I add a question?
 Go into editing mode using the edit button at the top-right. Then scroll the end of the document and add a new line, starting with h3, or three hash-tags.  Type a short title to your question.  Then start a new line and add more information.
 
+### Distrusting selected features or layer inputs in Model Builder
+Both the `layer_property()` algorithm for getting the coordinate reference system and the `Execute SQL` algorithm are 'acting up' with inputs other than all of the features in a 'features' input type to the model.
+To get a single point for your new case study, you may need to just run `centroids` and `mean coordinates` separately. 
+
 ### Not necessary to include the GDAL Convert Format tool in a model
 This is not helping, or even working correctly inside of a model. You may leave it out. This problem and advice were more appropriate to an older version of QGIS.
 
