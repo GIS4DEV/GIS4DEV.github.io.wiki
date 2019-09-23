@@ -6,7 +6,8 @@ Go into editing mode using the edit button at the top-right. Then scroll the end
 
 ### Distrusting selected features or layer inputs in Model Builder
 Both the `layer_property()` algorithm for getting the coordinate reference system and the `Execute SQL` algorithm are 'acting up' with inputs other than all of the features in a 'features' input type to the model.
-To get a single point for your new case study, you may need to just run `centroids` and `mean coordinates` separately. 
+To get a single point for your new case study, you may need to just run `centroids` and `mean coordinates` separately.
+I have added a bug report [here](https://github.com/qgis/QGIS/issues/31971) 
 
 ### Not necessary to include the GDAL Convert Format tool in a model
 This is not helping, or even working correctly inside of a model. You may leave it out. This problem and advice were more appropriate to an older version of QGIS.
