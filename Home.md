@@ -9,6 +9,9 @@ Both the `layer_property()` algorithm for getting the coordinate reference syste
 To get a single point for your new case study, you may need to just run `centroids` and `mean coordinates` separately.
 I have added a bug report [here](https://github.com/qgis/QGIS/issues/31971) 
 
+### Can Execute SQL algorithm only handle inputs directly, as opposed to outputs from other algorithms in the model?
+I am starting to wonder if the `Execute SQL` function will only work consistently if its inputs are both original inputs. If you get errors to the effect of "mean coordinates..." layer not found, then you may need to use the central business district point as the input to `Execute SQL`, bypassing `centroids` and `mean coordinates`.
+
 ### Not necessary to include the GDAL Convert Format tool in a model
 This is not helping, or even working correctly inside of a model. You may leave it out. This problem and advice were more appropriate to an older version of QGIS.
 
