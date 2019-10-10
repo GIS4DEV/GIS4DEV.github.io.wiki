@@ -1,6 +1,11 @@
 # Welcome to the Q-and-A wiki!  
 This is a wiki set up to ask questions and post answers regarding the technical challenges associated with using open-source geographic information systems.
 
+### SAGA Batch Script for channel analysis is running very slowly
+Some potential causes for this include:
+* A large flat area in the elevation model, e.g. an ocean or large inland lake. You might want to reclassify this to `nodata`.
+* The initialization threshold for `channels` should be appropriate to the measurement units in `flow accumulation`. In our example, our `flow accumulation` units were the number of cells, which is very different from the area in square meters.
+
 ### How can I add a question?
 Go into editing mode using the edit button at the top-right. Then scroll the end of the document and add a new line, starting with h3, or three hash-tags.  Type a short title to your question.  Then start a new line and add more information.
 
